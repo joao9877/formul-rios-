@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario 2</title>
+</head>
+<body>
+   
+<!--formulario-->
+
+<form action="test.html" method="post"></form>
+<fieldset>
+    <legend>dados gerais</legend>
+    <label for="nome">nome:</label>
+    <input type="text" minlength="3" id="nome">
+
+    <label for="data_nascimneto">data de nascimento:</label>
+    <input type="text" id="data_nascimneto">
+
+    <label for="cpf">CPF:</label>
+    <input type="text" minlength="11" id="cpf">
+</fieldset>
+<fieldset>
+    <legend form="tipo_endereço">TIPO:</legend>
+    <select id="tipo_endereço">
+        <option value="">selecione</option>
+        <option value="">rua</option>
+        <option value="">estrada</option>
+        <option value="">rodovia</option>
+        <option value="">outros</option>
+    </select>
+<label for="logradouro_endereço">logradouro:</label>
+<input type="text" id="logradouro_endereço">
+<label for="numero_endereço">número:</label>
+<input type="text" id="numero_endereço">
+<label for="complemento_endereço">complemento</label>
+<input type="text" id="complemento_endereço">
+
+</fieldset>
+<fieldset>
+    <legend>fale conosco</legend>
+    <label for="msg">mensagem</label>
+    <textarea type="text" id="msg"></textarea>
+</fieldset>
+<fieldset>
+    <button type="submit">enviar</button>
+    <button type="reset">limpar formulário</button> 
+    <!--nao limpou nada do formulario ao clicar-->
+</fieldset>
+</body>
+</html>
